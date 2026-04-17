@@ -19,7 +19,6 @@ public class MascotaController {
 
     final MascotaController mascotaController;
 
-
     public MascotaController(MascotaController mascotaController) {
         this.mascotaController = mascotaController;
     }
@@ -40,7 +39,7 @@ public class MascotaController {
     }
 
     @PostMapping("/save")
-    public String guardarNuevoTransportista(Mascota mascota) {
+    public String guardarNuevoMascota(Mascota mascota) {
         MascotaRepository.save(mascota);
         return "redirect:/mascota/list";
     }

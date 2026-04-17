@@ -12,6 +12,7 @@ import java.util.List;
 @Repository
 public interface MascotaRepository extends JpaRepository<mascota,Integer> {
 
+
     List<mascota> findbymascota (String textoIngresado);
 
     @Query(nativeQuery = true , value = "SELECT * FROM clinica_veterinaria.mascota where nombre = ?1)")
